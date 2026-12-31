@@ -17,6 +17,8 @@ Interested in web security. Always shipping side projects.
 &nbsp;
 <a href="https://discord.com/users/823836878339833876"><img src="https://skillicons.dev/icons?i=discord" height="40" alt="discord" /></a>
 <br/>
+<br/>
+
 <a href="https://guns.lol/doodlyyousuf"><img src="https://img.shields.io/badge/guns.lol-0B69FF?style=for-the-badge" height="40" alt="guns.lol" /></a>
 
  
